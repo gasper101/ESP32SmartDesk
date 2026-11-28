@@ -186,3 +186,11 @@ ESP32PROJEKT/
 ### Socket.IO Events
 * `desk:update` — Emitted on every new measurement with `{ empty, latest, sittingMinutes, breakAlert, thresholds }`.
 * `desk:cleared` — Emitted when stored data is wiped via `DELETE /api/data`.
+
+## Sources
+1. https://expressjs.com/ 
+2. https://react.dev/learn/build-a-react-app-from-scratch
+3. https://socket.io/docs/v4/
+4. https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf
+5. https://www.electronicwings.com/esp32/vl53l0x-sensor-interfacing-with-esp32
+6. https://www.youtube.com/watch?v=aH3sLEQI4_w&t=402s 
