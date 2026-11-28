@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Production build
+frontend/dist/
+
+# Runtime database & logs
+backend/data.json
+*.log
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
